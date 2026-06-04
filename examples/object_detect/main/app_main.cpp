@@ -81,4 +81,6 @@ extern "C" void app_main(void)
     run_detect_lcd();
     // try this if you don't have a lcd.
     // run_detect_term();
+
+
 }

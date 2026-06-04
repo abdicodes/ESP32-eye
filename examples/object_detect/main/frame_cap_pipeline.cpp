@@ -51,7 +51,7 @@ WhoFrameCap *get_lcd_dvp_frame_cap_pipeline()
     // which the disp task will display is 2 frames before than the frame which feeds into detection task. So the
     // detection task must finish within 2 frames, or the detect result will have a delay compared to the displayed
     // frame.
-    framesize_t frame_size = get_cam_frame_size_from_lcd_resolution();
+    framesize_t frame_size = FRAMESIZE_240X240;
 #ifdef BSP_BOARD_ESP32_S3_KORVO_2
     auto cam = new WhoS3Cam(PIXFORMAT_RGB565, frame_size, MODEL_TIME + 3, true, true);
 #else
@@ -65,7 +65,7 @@ WhoFrameCap *get_lcd_dvp_frame_cap_pipeline()
 WhoFrameCap *get_term_dvp_frame_cap_pipeline()
 {
     // Don't need lcd display, cam_fb_count can decrease 1.
-    framesize_t frame_size = get_cam_frame_size_from_lcd_resolution();
+    framesize_t frame_size = FRAMESIZE_240X240;
 #ifdef BSP_BOARD_ESP32_S3_KORVO_2
     auto cam = new WhoS3Cam(PIXFORMAT_RGB565, frame_size, MODEL_TIME + 2, true, true);
 #else
