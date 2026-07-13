@@ -2,7 +2,7 @@ set(src_dirs        ./)
 
 set(include_dirs    ./)
 
-set(requires who_detect_app)
+set(requires esp_wifi nvs_flash mqtt esp_netif who_detect_app)
 
 set(detect_component ${DETECT_MODEL} espressif__${DETECT_MODEL})
 
